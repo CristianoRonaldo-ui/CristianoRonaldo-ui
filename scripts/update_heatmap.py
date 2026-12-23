@@ -109,11 +109,10 @@ def render_stats(s):
     out = []
     for i, (label, value, unit, note) in enumerate(tiles):
         x, y = 24 + i % 2 * 205, 58 + i // 2 * 76
-        color = "#39d353" if i == 0 else "#e6edf3"
         out.append(
             f'<g class="t" style="animation-delay:{0.3 + i * 0.15:.2f}s">'
             f'<text x="{x}" y="{y}">{label}</text>'
-            f'<text x="{x}" y="{y + 27}" style="font-size:25px;font-weight:700;fill:{color}">{value}'
+            f'<text x="{x}" y="{y + 27}" style="font-size:25px;font-weight:700;fill:#e6edf3">{value}'
             f'<tspan dx="7" style="font-size:11px;font-weight:400;fill:#8b949e">{unit}</tspan></text>'
             f'<text x="{x}" y="{y + 43}" style="font-size:10px">{note}</text></g>')
     months = list(s["months"].items())
@@ -122,7 +121,7 @@ def render_stats(s):
     for i, (month, n) in enumerate(months):
         x, h = 24 + i * step, max(n / top * tall, 2)
         mid = x + (step - 7) / 2
-        fill = "#39d353" if n == top else "#26a641" if n else "#21262d"
+        fill = "#e6edf3" if n == top else "#7d8590" if n else "#21262d"  # same greys as portrait.svg
         out.append(
             f'<rect class="b" x="{x:.1f}" y="{base - h:.1f}" width="{step - 7:.1f}" height="{h:.1f}" rx="2" '
             f'fill="{fill}" style="transform-origin:0 {base}px;animation-delay:{1 + i * 0.06:.2f}s"/>'

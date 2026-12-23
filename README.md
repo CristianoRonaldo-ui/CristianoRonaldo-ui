@@ -8,6 +8,6 @@
 
 <img src="./portrait.svg" width="50%" alt="ASCII portrait of Gia Bao Vu"><img src="./stats.svg" width="50%" alt="GitHub streaks, totals and contributions per month">
 
-<img src="./scene.svg" width="100%" alt="A pixel robot with glasses walks through the snow to greet a snowman">
+<img src="./scene.svg" width="100%" alt="A pixel boy with glasses dribbles a ball through a snowy pine forest to greet a snowman, with a footballer in a red number 7 shirt hiding behind it">
 
 </div>

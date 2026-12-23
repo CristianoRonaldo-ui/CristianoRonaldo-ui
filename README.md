@@ -8,8 +8,6 @@
 
 <img src="./portrait.svg" width="50%" alt="ASCII portrait of Gia Bao Vu"><img src="./stats.svg" width="50%" alt="GitHub streaks, totals and contributions per month">
 
-<br>
-
-[rag_chatbot](https://github.com/CristianoRonaldo-ui/rag_chatbot) · [sms-spam-classifier](https://github.com/CristianoRonaldo-ui/sms-spam-classifier) · [mini-search-engine](https://github.com/CristianoRonaldo-ui/mini-search-engine)
+<img src="./scene.svg" width="100%" alt="A pixel robot with glasses walks through the snow to greet a snowman">
 
 </div>

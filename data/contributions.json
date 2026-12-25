@@ -6,7 +6,7 @@
   "longest_streak": 9,
   "longest_span": "Nov 19 - Nov 27",
   "active_days": 57,
-  "days": 369,
+  "days": 370,
   "best_day": 28,
   "best_date": "Dec 23",
   "average": 9.4,
@@ -1871,6 +1871,11 @@
    "date": "2026-12-24",
    "level": 2,
    "count": 10
+  },
+  {
+   "date": "2026-12-25",
+   "level": 0,
+   "count": 0
   }
  ]
 }

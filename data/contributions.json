@@ -1,15 +1,15 @@
 {
  "stats": {
-  "total": 647,
+  "total": 657,
   "current_streak": 12,
   "current_span": "Dec 21 - Jan 1",
   "longest_streak": 12,
   "longest_span": "Dec 21 - Jan 1",
   "active_days": 65,
-  "days": 370,
+  "days": 371,
   "best_day": 33,
   "best_date": "Dec 25",
-  "average": 10.0,
+  "average": 10.1,
   "months": {
    "2025-12": 0,
    "2026-01": 0,
@@ -24,7 +24,7 @@
    "2026-10": 29,
    "2026-11": 183,
    "2026-12": 239,
-   "2027-01": 5
+   "2027-01": 15
   }
  },
  "days": [
@@ -1875,8 +1875,13 @@
   },
   {
    "date": "2027-01-01",
-   "level": 1,
-   "count": 5
+   "level": 3,
+   "count": 15
+  },
+  {
+   "date": "2027-01-02",
+   "level": 0,
+   "count": 0
   }
  ]
 }
